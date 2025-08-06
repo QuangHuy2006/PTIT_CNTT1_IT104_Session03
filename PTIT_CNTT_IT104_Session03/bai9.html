@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Calculator</title>
+</head>
+<body>
+  <h2>Máy tính đơn giản</h2>
+
+  <input id="input1" type="number" placeholder="Số thứ nhất">
+  <input id="input2" type="number" placeholder="Số thứ hai">
+  <br><br>
+
+  <!-- Các nút thao tác -->
+  <button onclick="sum()">+</button>
+  <button onclick="difference()">-</button>
+  <button onclick="product()">*</button>
+  <button onclick="quotient()">/</button>
+  <button onclick="power()">^ (lũy thừa)</button>
+  <button onclick="sqrt()">√ (căn bậc n)</button>
+  <button onclick="factorial()">! (giai thừa)</button>
+
+  <h3>Kết quả: <span id="result">---</span></h3>
+
+  <script src="./dist/bai9.js"></script>
+</body>
+</html>
